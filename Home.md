@@ -1,1 +1,2 @@
-Welcome to the ONE wiki!
+Welcome to the ONE wiki! :smile: 
+
